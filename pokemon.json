@@ -1,0 +1,53 @@
+{
+  "Pokemons_gen1": [
+    {
+      "nome": "Squirtle",
+      "tipo": "Agua",
+      "nivel": 12
+    },
+    {
+      "nome": "Charmander",
+      "tipo": "Fogo",
+      "nivel": 14
+    },
+    {
+      "nome": "Bulbassauro",
+      "tipo": "Grama",
+      "nivel": 15
+    }
+  ],
+  "Pokemons_gen2": [
+    {
+      "nome": "Chikorita",
+      "tipo": "Grama",
+      "nivel": 13
+    },
+    {
+      "nome": "Cyndaquil",
+      "tipo": "Fogo",
+      "nivel": 14
+    },
+    {
+      "nome": "Totodile",
+      "tipo": "Agua",
+      "nivel": 12
+    }
+  ],
+  "Pokemons_gen3": [
+    {
+      "nome": "Treecko",
+      "tipo": "Grama",
+      "nivel": 13
+    },
+    {
+      "nome": "Torchic",
+      "tipo": "Fogo",
+      "nivel": 14
+    },
+    {
+      "nome": "Mudkip",
+      "tipo": "Agua",
+      "nivel": 12
+    }
+  ]
+}
